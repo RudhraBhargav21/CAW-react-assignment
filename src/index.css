@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f6f6f6;
+}
+
+.group {
+  border: 1px solid #ddd;
+  background: #fff;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.group-header {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.group-body {
+  padding-left: 20px;
+}
+
+.group-footer {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.rule {
+  display: flex;
+  gap: 10px;
+  margin: 8px 0;
+}
+
+button {
+  border: 1px solid #ccc;
+  background: #f8f8f8;
+  padding: 4px 8px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button:hover {
+  background: #eaeaea;
+}
+
+.delete-btn {
+  background: #fff;
+  border: 1px solid #ccc;
+}
